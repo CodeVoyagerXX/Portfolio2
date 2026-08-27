@@ -36,7 +36,7 @@
     --gutter: 24px;
     --margin-desktop: 64px;
     --margin-mobile: 20px;
-    --section-gap: 120px;
+    --section-gap: 56px;
     --container-max: 1380px;
 
     /* Radii */
@@ -235,4 +235,44 @@ body {
     100% {
         transform: translateX(-50%);
     }
+}
+
+/* ==========================================
+ * AOS SCROLL ANIMATION ENGINE
+ * ========================================== */
+[data-aos] {
+    opacity: 0;
+    transition-property: transform, opacity;
+    transition-duration: 0.75s;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform, opacity;
+}
+
+[data-aos="fade-up"] {
+    transform: translateY(36px);
+}
+
+[data-aos="fade-down"] {
+    transform: translateY(-36px);
+}
+
+[data-aos="fade-right"] {
+    transform: translateX(-36px);
+}
+
+[data-aos="fade-left"] {
+    transform: translateX(36px);
+}
+
+[data-aos="zoom-in"] {
+    transform: scale(0.92);
+}
+
+[data-aos="zoom-out"] {
+    transform: scale(1.08);
+}
+
+[data-aos].aos-animate {
+    opacity: 1;
+    transform: translate(0, 0) scale(1);
 }

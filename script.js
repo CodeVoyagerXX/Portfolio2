@@ -25,6 +25,16 @@ document.addEventListener('DOMContentLoaded', () => {
     // 3. SMOOTH SCROLLING FOR NAVIGATION LINKS
     // ==========================================
     initSmoothScroll();
+
+    // ==========================================
+    // 4. CONTACT FORM HANDLING
+    // ==========================================
+    initContactForm();
+
+    // ==========================================
+    // 5. AOS SCROLL REVEAL ANIMATIONS
+    // ==========================================
+    initAOS();
 });
 
 /**
@@ -40,8 +50,8 @@ function initPreloader() {
 
     const bootMessages = [
         "> MOUNTING_CORE_MODULES...",
-        "> LOADING_NEURAL_WEIGHTS...",
-        "> INITIALIZING_PROJECT_NODES...",
+        "> INITIALIZING_FULLSTACK_ENGINE...",
+        "> LOADING_PROJECT_NODES...",
         "> ESTABLISHING_ENCRYPTED_SESSION...",
         "> SYSTEM_READY_WELCOME"
     ];
@@ -183,4 +193,91 @@ function initSmoothScroll() {
             }
         });
     });
+}
+
+/**
+ * Interactive Contact Form Handling
+ */
+function initContactForm() {
+    const contactForm = document.getElementById('contact-form');
+    const formStatus = document.getElementById('form-status');
+    const submitBtn = document.getElementById('contact-submit-btn');
+
+    if (!contactForm) return;
+
+    contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        const name = document.getElementById('contact-name').value.trim();
+        const email = document.getElementById('contact-email').value.trim();
+        const subject = document.getElementById('contact-subject').value;
+        const message = document.getElementById('contact-message').value.trim();
+
+        if (!name || !email || !message) {
+            showStatus('> ERROR: Please fill in all required fields.', 'bg-red-950/60', 'text-red-400', 'border-red-500/40');
+            return;
+        }
+
+        // Show sending state
+        if (submitBtn) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = `<span class="material-symbols-outlined text-[18px] animate-spin">sync</span> <span>TRANSMITTING...</span>`;
+        }
+
+        setTimeout(() => {
+            // Construct mailto link as fallback backup for direct email client delivery
+            const mailtoBody = encodeURIComponent(`Hello Chavishka,\n\nMy name is ${name} (${email}).\n\n${message}`);
+            const mailtoSubject = encodeURIComponent(`[Portfolio Contact] ${subject}`);
+            const mailtoUrl = `mailto:schavishka979@gmail.com?subject=${mailtoSubject}&body=${mailtoBody}`;
+
+            window.location.href = mailtoUrl;
+
+            showStatus('> TRANSMISSION_SUCCESSFUL: Email client opened with your message payload.', 'bg-primary-fixed/10', 'text-primary-fixed', 'border-primary-fixed/40');
+
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<span class="material-symbols-outlined text-[18px]">check_circle</span> <span>MESSAGE SENT</span>`;
+                setTimeout(() => {
+                    submitBtn.innerHTML = `<span class="material-symbols-outlined text-[18px]">send</span> <span>SEND MESSAGE</span>`;
+                }, 3000);
+            }
+
+            contactForm.reset();
+        }, 600);
+    });
+
+    function showStatus(text, bgClass, textClass, borderClass) {
+        if (!formStatus) return;
+        formStatus.className = `p-3.5 rounded font-label-mono text-[12px] border ${bgClass} ${textClass} ${borderClass} transition-all duration-300`;
+        formStatus.textContent = text;
+        formStatus.classList.remove('hidden');
+    }
+}
+
+/**
+ * High-performance IntersectionObserver AOS Scroll Animation Engine
+ */
+function initAOS() {
+    const observerOptions = {
+        root: null,
+        rootMargin: '0px 0px -40px 0px',
+        threshold: 0.08
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting) {
+                const delay = entry.target.getAttribute('data-aos-delay') || 0;
+                setTimeout(() => {
+                    entry.target.classList.add('aos-animate');
+                }, parseInt(delay));
+                // Option to animate once or continuously
+                if (entry.target.getAttribute('data-aos-once') === 'true') {
+                    observer.unobserve(entry.target);
+                }
+            }
+        });
+    }, observerOptions);
+
+    document.querySelectorAll('[data-aos]').forEach(el => observer.observe(el));
 }
