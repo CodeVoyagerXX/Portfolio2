@@ -70,10 +70,24 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 120px;
     font-size: 16px;
     color-scheme: dark;
     overflow-x: hidden;
     max-width: 100vw;
+}
+
+section[id] {
+    scroll-margin-top: 120px;
+}
+
+@media (min-width: 640px) {
+    html {
+        scroll-padding-top: 140px;
+    }
+    section[id] {
+        scroll-margin-top: 140px;
+    }
 }
 
 body {
@@ -206,6 +220,16 @@ body {
     pointer-events: none;
 }
 
+/* Scrollbar Hidden Utility for Mobile Carousels */
+.scrollbar-none::-webkit-scrollbar {
+    display: none;
+}
+
+.scrollbar-none {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
 /* Blinking Terminal Cursor */
 .blinking-cursor::after {
     content: '█';
@@ -275,4 +299,27 @@ body {
 [data-aos].aos-animate {
     opacity: 1;
     transform: translate(0, 0) scale(1);
+}
+
+/* ==========================================
+ * MATERIAL SYMBOLS FOUT PROTECTION
+ * ========================================== */
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+    font-display: block;
+}
+
+html:not(.fonts-loaded) .material-symbols-outlined {
+    visibility: hidden !important;
 }

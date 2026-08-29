@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;700;800&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
     
     <link rel="stylesheet" href="styles.css">
     
@@ -157,9 +157,9 @@
 
     <!-- NAVIGATION -->
     <nav class="bg-surface/80 backdrop-blur-md fixed top-0 w-full z-50 border-b border-white/10 shadow-[0_0_15px_rgba(182,255,0,0.1)]">
-        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-20 max-w-container-max mx-auto">
-            <a class="font-headline-lg-mobile text-[22px] sm:text-[26px] font-bold text-primary-fixed tracking-tighter flex items-center gap-2" href="#hero">
-                <span class="material-symbols-outlined text-primary-fixed">terminal</span>
+        <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-14 sm:h-20 max-w-container-max mx-auto">
+            <a class="font-headline-lg-mobile text-[16px] sm:text-[24px] font-bold text-primary-fixed tracking-tighter flex items-center gap-1.5 sm:gap-2" href="#hero">
+                <span class="material-symbols-outlined text-[18px] sm:text-[24px] text-primary-fixed">terminal</span>
                 <span>CodeVoyagerXX</span>
             </a>
             
@@ -171,67 +171,74 @@
                 <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm" href="#about">About</a>
             </div>
 
-            <div class="flex items-center gap-4">
+            <div class="flex items-center gap-2 sm:gap-4">
                 <a class="hidden lg:flex items-center gap-2 text-on-surface-variant hover:text-primary-fixed transition-colors font-label-mono text-caption border border-white/10 px-3 py-1.5 rounded" href="https://github.com/CodeVoyagerXX" target="_blank" rel="noopener">
                     <span class="material-symbols-outlined text-[16px]">code</span>
                     GitHub
                 </a>
-                <a class="bg-primary-fixed text-[#080d02] font-bold font-label-mono text-[12px] sm:text-label-mono px-4 sm:px-5 py-2 sm:py-2.5 rounded-DEFAULT hover:glow-primary transition-all duration-300 flex items-center gap-1 sm:gap-2 whitespace-nowrap" href="#contact">
-                    Let's Talk <span class="material-symbols-outlined text-[16px] sm:text-[18px]">arrow_forward</span>
+                <a class="bg-primary-fixed text-[#080d02] font-bold font-label-mono text-[10px] sm:text-label-mono px-2.5 sm:px-5 py-1 sm:py-2.5 rounded-DEFAULT hover:glow-primary transition-all duration-300 flex items-center gap-1 sm:gap-2 whitespace-nowrap" href="#contact">
+                    Let's Talk <span class="material-symbols-outlined text-[14px] sm:text-[18px]">arrow_forward</span>
                 </a>
             </div>
         </div>
     </nav>
 
-    <main class="flex-grow pt-32 pb-section-gap relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-section-gap">
+    <main class="flex-grow pt-20 md:mt-4 mt-7 sm:pt-32 pb-section-gap relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-section-gap">
         
         <!-- HERO SECTION -->
         <section id="hero" class="flex flex-col items-center justify-between">
             <div class="flex flex-col lg:flex-row items-center justify-between gap-gutter lg:gap-16 w-full">
                 
-                <div class="w-full lg:w-1/2 flex flex-col items-start gap-6" data-aos="fade-right">
-                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-DEFAULT border border-primary-fixed/30 bg-primary-fixed/10 font-label-mono text-[11px] sm:text-label-mono text-primary-fixed">
-                        <span class="w-2 h-2 rounded-full bg-primary-fixed animate-ping"></span>
-                        <span>Available for Full-Stack Roles & Technical Projects</span>
+                <div class="w-full lg:w-1/2 flex flex-col items-start gap-5 sm:gap-6" data-aos="fade-right">
+                    <!-- STATUS BADGE -->
+                    <div class="w-full border border-primary-fixed/40 bg-primary-fixed/10 p-3 rounded font-label-mono text-[11px] sm:text-[13px] text-primary-fixed flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-primary-fixed animate-ping flex-shrink-0"></span>
+                        <span class="leading-tight font-bold">Available for Full-Stack Roles & Technical Projects</span>
                     </div>
                     
                     <div class="space-y-4 w-full">
-                        <h1 class="font-headline-lg-mobile text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface max-w-2xl break-words">
+                        <h1 class="font-headline-lg-mobile text-[26px] sm:text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface max-w-2xl break-words leading-tight">
                             Chavishka Silva <br />
-                            <span class="text-primary-fixed font-extrabold block text-[32px] sm:text-[44px] md:text-[54px] leading-tight">Full-Stack Developer</span>
+                            <span class="text-primary-fixed font-extrabold block text-[30px] sm:text-[44px] md:text-[54px] leading-tight">Full-Stack Developer</span>
                         </h1>
-                        <p class="font-label-mono text-[13px] sm:text-[15px] text-primary-fixed-dim font-bold tracking-wide flex items-center gap-2 flex-wrap">
-                            <span>BEng Software Engineering Undergraduate</span>
-                            <span class="text-white/30 hidden sm:inline">•</span>
-                            <span class="text-primary-fixed">1 Year Industry Experience</span>
-                        </p>
-                        <p class="font-body-lg text-body-md sm:text-body-lg text-on-surface-variant max-w-xl">
-                            Specializing in full-stack web applications, scalable backend microservices, and cloud-integrated systems. Delivering high-performance software solutions from Kalutara, Sri Lanka.
-                        </p>
+                        
+                        <!-- ACCENT CONTAINER WITH LEFT GREEN BORDER -->
+                        <div class="border-l-2 border-primary-fixed pl-4 py-0.5 space-y-3 my-2">
+                            <p class="font-label-mono text-[11px] sm:text-[13px] text-on-surface-variant font-bold tracking-wider uppercase">
+                                BENG SOFTWARE ENGINEERING UNDERGRADUATE
+                            </p>
+                            <p class="font-label-mono text-[12px] sm:text-[14px] text-primary-fixed font-bold tracking-wider uppercase">
+                                1 YEAR INDUSTRY EXPERIENCE
+                            </p>
+                            <p class="font-label-mono text-[12px] sm:text-[14px] text-on-surface-variant leading-relaxed opacity-95 max-w-xl">
+                                Specializing in full-stack web applications, scalable backend microservices, and cloud-integrated systems. Delivering high-performance software solutions from Kalutara, Sri Lanka.
+                            </p>
+                        </div>
                     </div>
 
-                    <div class="flex flex-col sm:flex-row flex-wrap items-center gap-3 sm:gap-4 mt-2 w-full">
-                        <a class="w-full sm:w-auto justify-center bg-primary-fixed text-[#080d02] font-bold font-label-mono text-label-mono px-7 py-3.5 rounded-DEFAULT hover:glow-primary transition-all duration-300 flex items-center gap-2" href="#experience">
+                    <!-- BUTTONS -->
+                    <div class="flex flex-col sm:flex-row flex-wrap items-center gap-3 sm:gap-4 mt-1 w-full">
+                        <a class="w-full sm:w-auto justify-center bg-primary-fixed text-[#080d02] font-bold font-label-mono text-label-mono px-7 py-3.5 rounded hover:glow-primary transition-all duration-300 flex items-center gap-2" href="#experience">
                             <span class="material-symbols-outlined text-[18px]">badge</span>
                             View Experience
                         </a>
-                        <a class="w-full sm:w-auto justify-center bg-surface-variant border border-white/20 text-on-surface font-label-mono text-label-mono px-7 py-3.5 rounded-DEFAULT hover:border-primary-fixed hover:text-primary-fixed transition-all duration-300 flex items-center gap-2" href="#projects">
+                        <a class="w-full sm:w-auto justify-center bg-[#13190d] border border-white/15 text-on-surface font-label-mono text-label-mono px-7 py-3.5 rounded hover:border-primary-fixed hover:text-primary-fixed transition-all duration-300 flex items-center gap-2" href="#projects">
                             <span class="material-symbols-outlined text-[18px]">folder_open</span>
                             View Projects
                         </a>
                     </div>
 
-                    <div class="grid grid-cols-3 gap-4 sm:gap-6 mt-6 pt-6 border-t border-white/10 w-full">
+                    <div class="grid grid-cols-3 gap-4 sm:gap-6 mt-4 pt-5 border-t border-white/10 w-full">
                         <div>
-                            <div class="font-headline-lg-mobile text-[22px] sm:text-headline-lg-mobile text-primary-fixed font-bold">1 YEAR</div>
+                            <div class="font-headline-lg-mobile text-[20px] sm:text-headline-lg-mobile text-primary-fixed font-bold">1 YEAR</div>
                             <div class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">Industry Experience</div>
                         </div>
                         <div>
-                            <div class="font-headline-lg-mobile text-[22px] sm:text-headline-lg-mobile text-on-surface font-bold">50+</div>
+                            <div class="font-headline-lg-mobile text-[20px] sm:text-headline-lg-mobile text-on-surface font-bold">15+</div>
                             <div class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">Production Projects</div>
                         </div>
                         <div>
-                            <div class="font-headline-lg-mobile text-[22px] sm:text-headline-lg-mobile text-on-surface font-bold">2027</div>
+                            <div class="font-headline-lg-mobile text-[20px] sm:text-headline-lg-mobile text-on-surface font-bold">2027</div>
                             <div class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">BEng Graduation</div>
                         </div>
                     </div>
@@ -305,7 +312,7 @@
         <!-- SKILLS SECTION -->
         <section id="skills" data-aos="fade-up">
             <div class="mb-gutter md:mb-[64px]" data-aos="fade-up">
-                <h2 class="font-headline-lg-mobile md:font-headline-lg text-[28px] sm:text-headline-lg-mobile md:text-headline-lg text-primary flex items-center gap-2">
+                <h2 class="font-headline-lg-mobile md:font-headline-lg text-[26px] sm:text-headline-lg-mobile md:text-headline-lg text-primary flex items-center gap-2">
                     <span class="text-primary-fixed-dim">&gt;</span> TECHNICAL_SKILLS<span class="w-[8px] sm:w-[12px] h-[30px] sm:h-[40px] bg-primary-fixed-dim inline-block cursor-blink ml-1"></span>
                 </h2>
                 <p class="font-body-md text-[14px] sm:text-body-md text-on-surface-variant mt-4 max-w-2xl">
@@ -322,21 +329,44 @@
                         <span class="material-symbols-outlined text-[16px] sm:text-[18px]">terminal</span> MODULE_01 // LANGUAGES
                     </div>
                     <div class="space-y-4">
-                        <div class="flex items-center justify-between border-b border-outline-variant/30 pb-2">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">JavaScript / TypeScript</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">ES6+ & Type-Safe Apps</span>
+                        <div>
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">JavaScript / TypeScript</span>
+                                <span class="font-label-mono text-[11px] text-primary-fixed font-bold">95%</span>
+                            </div>
+                            <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-primary-fixed h-full rounded-full shadow-[0_0_8px_rgba(177,248,0,0.6)]" style="width: 95%"></div>
+                            </div>
                         </div>
-                        <div class="flex items-center justify-between border-b border-outline-variant/30 pb-2">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">Python</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">ML & Data Science</span>
+
+                        <div>
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">Python</span>
+                                <span class="font-label-mono text-[11px] text-primary-fixed font-bold">90%</span>
+                            </div>
+                            <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-primary-fixed h-full rounded-full shadow-[0_0_8px_rgba(177,248,0,0.6)]" style="width: 90%"></div>
+                            </div>
                         </div>
-                        <div class="flex items-center justify-between border-b border-outline-variant/30 pb-2">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">Java</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">OOP & Multi-threading</span>
+
+                        <div>
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">Java</span>
+                                <span class="font-label-mono text-[11px] text-primary-fixed font-bold">85%</span>
+                            </div>
+                            <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-primary-fixed h-full rounded-full shadow-[0_0_8px_rgba(177,248,0,0.6)]" style="width: 85%"></div>
+                            </div>
                         </div>
-                        <div class="flex items-center justify-between border-b border-outline-variant/30 pb-2">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">PHP</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">Backend Scripting</span>
+
+                        <div>
+                            <div class="flex items-center justify-between mb-1.5">
+                                <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">PHP</span>
+                                <span class="font-label-mono text-[11px] text-primary-fixed font-bold">80%</span>
+                            </div>
+                            <div class="w-full bg-white/10 h-1.5 rounded-full overflow-hidden">
+                                <div class="bg-primary-fixed h-full rounded-full shadow-[0_0_8px_rgba(177,248,0,0.6)]" style="width: 80%"></div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -353,7 +383,9 @@
                         <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> Next.js</span>
                         <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> Node.js</span>
                         <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> Express.js</span>
+                        <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> FastAPI</span>
                         <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> Spring Boot</span>
+                        <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> Socket.io</span>
                         <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> Tailwind CSS</span>
                         <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> REST APIs</span>
                         <span class="font-caption text-[10px] sm:text-caption px-2 sm:px-3 py-1.5 sm:py-2 bg-primary-fixed-dim/10 border border-primary-fixed-dim/30 text-primary font-bold rounded flex items-center gap-1"><span class="w-1.5 h-1.5 rounded-full bg-primary-fixed"></span> HTML5 / CSS3</span>
@@ -369,16 +401,16 @@
                     </div>
                     <div class="space-y-4">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-outline-variant/30 pb-2 gap-1 sm:gap-0">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary">MySQL & SQL</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">Relational Databases</span>
+                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">PostgreSQL, MySQL & Prisma ORM</span>
+                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">Relational DBs & ORMs</span>
                         </div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-outline-variant/30 pb-2 gap-1 sm:gap-0">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary">MongoDB & Supabase</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">NoSQL & BaaS</span>
+                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">MongoDB, Redis & Supabase</span>
+                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">NoSQL & In-Memory Cache</span>
                         </div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-outline-variant/30 pb-2 gap-1 sm:gap-0">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary">AWS (EC2, CloudFront)</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">Cloud Infrastructure</span>
+                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">AWS (EC2, CloudFront) & Docker</span>
+                            <span class="font-label-mono text-[10px] sm:text-caption text-primary-fixed">Cloud Infrastructure & Containers</span>
                         </div>
                     </div>
                 </div>
@@ -392,18 +424,21 @@
                     </div>
                     <div class="space-y-4">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-outline-variant/30 pb-2 gap-1 sm:gap-0">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary">Git, GitHub & CI/CD</span>
-                            <span class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">Version Control & Workflow</span>
+                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">Git, GitHub & GitHub Actions</span>
+                            <span class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">Version Control & CI/CD</span>
                         </div>
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between border-b border-outline-variant/30 pb-2 gap-1 sm:gap-0">
-                            <span class="font-body-md text-[14px] sm:text-body-md text-primary">Windows & Linux (Ubuntu)</span>
+                            <span class="font-body-md text-[14px] sm:text-body-md text-primary font-bold">Windows & Linux (Ubuntu)</span>
                             <span class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">OS Development</span>
                         </div>
                         <div class="flex flex-wrap gap-2 pt-2">
-                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded">Jest</span>
-                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded">Figma</span>
-                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded">Photoshop</span>
-                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded">Canva</span>
+                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded font-bold">Docker</span>
+                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded font-bold">Postman</span>
+                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded font-bold">Jest</span>
+                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded font-bold">Pandas</span>
+                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded font-bold">Selenium</span>
+                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded font-bold">Figma</span>
+                            <span class="font-caption text-[10px] sm:text-caption px-2 py-1 bg-surface-variant/50 border border-outline-variant/30 text-on-surface rounded font-bold">Canva</span>
                         </div>
                     </div>
                 </div>
@@ -412,159 +447,45 @@
 
         <!-- PROJECTS SECTION -->
         <section id="projects" class="relative" data-aos="fade-up">
-            <header class="mb-10 sm:mb-16 flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 border-b border-white/10 pb-6 sm:pb-8" data-aos="fade-up">
+            <!-- FEATURED PROJECTS SUBSECTION -->
+            <header class="mb-8 sm:mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 border-b border-white/10 pb-6" data-aos="fade-up">
                 <div>
-                    <span class="font-label-mono text-[12px] sm:text-label-mono text-surface-tint mb-2 sm:mb-4 block opacity-80">// PRODUCTION_MODULE</span>
-                    <h2 class="font-headline-lg-mobile md:font-headline-lg text-[28px] sm:text-headline-lg-mobile md:text-headline-lg text-primary uppercase tracking-tight">
+                    <span class="font-label-mono text-[12px] sm:text-label-mono text-surface-tint mb-2 block opacity-80">// PERSONAL_&_ACADEMIC_PORTFOLIO</span>
+                    <h2 class="font-headline-lg-mobile text-[26px] sm:text-[28px] md:text-headline-lg text-primary uppercase tracking-tight whitespace-nowrap">
                         &gt; FEATURED_PROJECTS<span class="text-surface-tint animate-pulse">_</span>
                     </h2>
                 </div>
                 <div class="font-caption text-[12px] sm:text-caption text-on-surface-variant max-w-sm text-left md:text-right">
-                    Full-Stack Web Applications, Real-Time Systems, and Machine Learning predictive models engineered by Chavishka Silva.
+                    Interactive project showcase engineered by Chavishka Silva. Click any project card to view full technical details.
                 </div>
             </header>
 
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
-                
-                <article class="glass-card rounded-lg overflow-hidden group relative flex flex-col h-full" data-aos="fade-up" data-aos-delay="100">
-                    <div class="scan-line"></div>
-                    <div class="relative h-48 md:h-52 w-full overflow-hidden border-b border-white/5">
-                        <div class="absolute inset-0 bg-black/30 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
-                        <img class="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700 ease-out" alt="Tourism Sites Itinerary Management System" src="images/tourism_itinerary_app_1787601896158.png" />
-                        <div class="absolute top-3 left-3 z-20 flex gap-2">
-                            <span class="bg-surface-tint/10 border border-surface-tint/30 text-surface-tint px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Apr 2025 - Present</span>
-                            <span class="bg-black/60 border border-white/10 text-white px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Full-Stack</span>
-                        </div>
-                    </div>
-                    <div class="p-4 sm:p-5 flex flex-col flex-grow">
-                        <div class="mb-4">
-                            <h3 class="font-body-lg text-[16px] sm:text-body-lg text-primary font-bold mb-2 group-hover:text-surface-tint transition-colors">
-                                &gt; Tourism Sites (Itinerary Management)
-                            </h3>
-                            <p class="font-body-md text-[12px] sm:text-caption text-on-surface-variant">
-                                Built an interactive Next.js web app with user authentication, dynamic itinerary management, and an admin dashboard. Integrated Supabase & Cloudinary.
-                            </p>
-                        </div>
-                        <div class="mt-auto pt-4 flex flex-wrap gap-1.5 sm:gap-2">
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Next.js</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Node.js</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Supabase</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Cloudinary</span>
-                        </div>
-                    </div>
-                </article>
+            <div class="relative mb-14 sm:mb-24">
+                <div id="featured-projects-grid" class="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 overflow-x-auto sm:overflow-visible snap-x snap-mandatory scrollbar-none py-1 -mx-4 px-4 sm:mx-0 sm:px-0"></div>
+                <!-- Mobile Carousel Pagination Dots -->
+                <div id="featured-carousel-dots" class="sm:hidden flex justify-center items-center gap-2 mt-4"></div>
+            </div>
 
-                <article class="glass-card rounded-lg overflow-hidden group relative flex flex-col h-full" data-aos="fade-up" data-aos-delay="200">
-                    <div class="scan-line" style="animation-delay: 0.4s;"></div>
-                    <div class="relative h-48 md:h-52 w-full overflow-hidden border-b border-white/5">
-                        <div class="absolute inset-0 bg-black/30 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
-                        <img class="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700 ease-out" alt="Sanction Guard System" src="images/sanction_guard_app_1787601943937.png" />
-                        <div class="absolute top-3 left-3 z-20 flex gap-2">
-                            <span class="bg-surface-tint/10 border border-surface-tint/30 text-surface-tint px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Dec 2024 - Jan 2025</span>
-                            <span class="bg-black/60 border border-white/10 text-white px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Cloud</span>
-                        </div>
+            <!-- INTERNSHIP / INDUSTRY PROJECTS SUBSECTION -->
+            <header class="mb-8 sm:mb-12 flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 border-b border-primary-fixed/30 pb-6" data-aos="fade-up">
+                <div>
+                    <div class="flex items-center gap-2 mb-2 flex-wrap">
+                        <span class="bg-primary-fixed text-[#080d02] font-label-mono text-[10px] sm:text-caption font-bold px-2.5 py-0.5 rounded">UVEXZON (JULY 2025 – JULY 2026)</span>
+                        <span class="font-label-mono text-[11px] text-primary-fixed font-bold">// INDUSTRY_EXPERIENCE</span>
                     </div>
-                    <div class="p-4 sm:p-5 flex flex-col flex-grow">
-                        <div class="mb-4">
-                            <h3 class="font-body-lg text-[16px] sm:text-body-lg text-primary font-bold mb-2 group-hover:text-surface-tint transition-colors">
-                                &gt; Sanction Guard (Screening)
-                            </h3>
-                            <p class="font-body-md text-[12px] sm:text-caption text-on-surface-variant">
-                                Real-time sanction screening platform using Node.js & Express with fuzzy name-matching. Deployed on AWS EC2 leveraging Elasticsearch.
-                            </p>
-                        </div>
-                        <div class="mt-auto pt-4 flex flex-wrap gap-1.5 sm:gap-2">
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Express.js</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">React</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">AWS EC2</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Elasticsearch</span>
-                        </div>
-                    </div>
-                </article>
+                    <h2 class="font-headline-lg-mobile text-[24px] sm:text-[28px] md:text-headline-lg text-primary uppercase tracking-tight whitespace-nowrap">
+                        &gt; INTERNSHIP_PROJECTS<span class="text-primary-fixed animate-pulse">_</span>
+                    </h2>
+                </div>
+                <div class="font-caption text-[12px] sm:text-caption text-on-surface-variant max-w-md text-left md:text-right">
+                    Real-world corporate web platforms, e-commerce redesigns, and client dashboards built during Software Engineering Internship at Uvexzon.
+                </div>
+            </header>
 
-                <article class="glass-card rounded-lg overflow-hidden group relative flex flex-col h-full" data-aos="fade-up" data-aos-delay="300">
-                    <div class="scan-line" style="animation-delay: 0.8s;"></div>
-                    <div class="relative h-48 md:h-52 w-full overflow-hidden border-b border-white/5">
-                        <div class="absolute inset-0 bg-black/30 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
-                        <img class="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700 ease-out" alt="Breast Cancer Prediction ML Dashboard" src="images/cancer_prediction_app_1787601967697.png" />
-                        <div class="absolute top-3 left-3 z-20 flex gap-2">
-                            <span class="bg-surface-tint/10 border border-surface-tint/30 text-surface-tint px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">May 2025</span>
-                            <span class="bg-black/60 border border-white/10 text-white px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Machine Learning</span>
-                        </div>
-                    </div>
-                    <div class="p-4 sm:p-5 flex flex-col flex-grow">
-                        <div class="mb-4">
-                            <h3 class="font-body-lg text-[16px] sm:text-body-lg text-primary font-bold mb-2 group-hover:text-surface-tint transition-colors">
-                                &gt; Breast Cancer Survival Prediction
-                            </h3>
-                            <p class="font-body-md text-[12px] sm:text-caption text-on-surface-variant">
-                                Supervised ML classification and regression models in Python to predict mortality status and survival duration using scikit-learn.
-                            </p>
-                        </div>
-                        <div class="mt-auto pt-4 flex flex-wrap gap-1.5 sm:gap-2">
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Python</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">scikit-learn</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Pandas</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">ML Modeling</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="glass-card rounded-lg overflow-hidden group relative flex flex-col h-full" data-aos="fade-up" data-aos-delay="100">
-                    <div class="scan-line" style="animation-delay: 1.2s;"></div>
-                    <div class="relative h-48 md:h-52 w-full overflow-hidden border-b border-white/5">
-                        <div class="absolute inset-0 bg-black/30 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
-                        <img class="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700 ease-out" alt="Real-time Ticketing System" src="images/event_ticketing_app_1787601994705.png" />
-                        <div class="absolute top-3 left-3 z-20 flex gap-2">
-                            <span class="bg-surface-tint/10 border border-surface-tint/30 text-surface-tint px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Dec 2024</span>
-                            <span class="bg-black/60 border border-white/10 text-white px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Java</span>
-                        </div>
-                    </div>
-                    <div class="p-4 sm:p-5 flex flex-col flex-grow">
-                        <div class="mb-4">
-                            <h3 class="font-body-lg text-[16px] sm:text-body-lg text-primary font-bold mb-2 group-hover:text-surface-tint transition-colors">
-                                &gt; Real-Time Event Ticketing
-                            </h3>
-                            <p class="font-body-md text-[12px] sm:text-caption text-on-surface-variant">
-                                Multi-threaded ticketing engine using OOP principles in Java. Features a robust Spring Boot RESTful API communicating with a React UI.
-                            </p>
-                        </div>
-                        <div class="mt-auto pt-4 flex flex-wrap gap-1.5 sm:gap-2">
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Spring Boot</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">React.js</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Java</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">REST API</span>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="glass-card rounded-lg overflow-hidden group relative flex flex-col h-full" data-aos="fade-up" data-aos-delay="200">
-                    <div class="scan-line" style="animation-delay: 1.6s;"></div>
-                    <div class="relative h-48 md:h-52 w-full overflow-hidden border-b border-white/5">
-                        <div class="absolute inset-0 bg-black/30 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
-                        <img class="object-cover w-full h-full transform group-hover:scale-105 transition-transform duration-700 ease-out" alt="Easy Travels Booking Platform" src="images/easy_travels_app_1787602024401.png" />
-                        <div class="absolute top-3 left-3 z-20 flex gap-2">
-                            <span class="bg-surface-tint/10 border border-surface-tint/30 text-surface-tint px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Nov 2024</span>
-                            <span class="bg-black/60 border border-white/10 text-white px-2 py-0.5 font-label-mono text-[10px] sm:text-caption rounded-sm backdrop-blur-sm">Web App</span>
-                        </div>
-                    </div>
-                    <div class="p-4 sm:p-5 flex flex-col flex-grow">
-                        <div class="mb-4">
-                            <h3 class="font-body-lg text-[16px] sm:text-body-lg text-primary font-bold mb-2 group-hover:text-surface-tint transition-colors">
-                                &gt; Easy Travels (Van Booking)
-                            </h3>
-                            <p class="font-body-md text-[12px] sm:text-caption text-on-surface-variant">
-                                Real-time van booking platform supporting trip scheduling, OpenStreetMap API routing, and a responsive React + Vite UI.
-                            </p>
-                        </div>
-                        <div class="mt-auto pt-4 flex flex-wrap gap-1.5 sm:gap-2">
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">React.js</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">Vite</span>
-                            <span class="px-2 py-0.5 bg-white/5 border border-white/10 text-on-surface font-label-mono text-[10px] sm:text-caption rounded-sm">OpenStreetMap</span>
-                        </div>
-                    </div>
-                </article>
-
+            <div class="relative">
+                <div id="internship-projects-grid" class="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 overflow-x-auto sm:overflow-visible snap-x snap-mandatory scrollbar-none py-1 -mx-4 px-4 sm:mx-0 sm:px-0"></div>
+                <!-- Mobile Carousel Pagination Dots -->
+                <div id="internship-carousel-dots" class="sm:hidden flex justify-center items-center gap-2 mt-4"></div>
             </div>
         </section>
 
@@ -572,7 +493,7 @@
         <section id="experience" data-aos="fade-up">
             <header class="mb-10 sm:mb-12 border-l-2 border-primary-fixed pl-4 sm:pl-6 py-2 scanline-overlay" data-aos="fade-up">
                 <p class="font-label-mono text-label-mono text-outline mb-2">root / experience / career_history.sh</p>
-                <h2 class="font-headline-lg-mobile md:font-headline-lg text-[28px] sm:text-headline-lg-mobile md:text-headline-lg text-primary blinking-cursor">
+                <h2 class="font-headline-lg-mobile text-[26px] sm:text-[28px] md:text-headline-lg text-primary blinking-cursor">
                     &gt; WORK_EXPERIENCE // INDUSTRY_LOG
                 </h2>
                 <p class="font-body-lg text-[14px] sm:text-body-lg text-on-surface-variant mt-4 max-w-2xl">
@@ -676,8 +597,8 @@
         <section id="about" data-aos="fade-up">
             <header class="mb-10 sm:mb-12 border-l-2 border-primary-fixed pl-4 sm:pl-6 py-2">
                 <p class="font-label-mono text-label-mono text-outline mb-2">root / profile / about_me.md</p>
-                <h2 class="font-headline-lg-mobile md:font-headline-lg text-[28px] sm:text-headline-lg-mobile md:text-headline-lg text-primary flex items-center gap-2">
-                    <span class="text-primary-fixed-dim">&gt;</span> ABOUT_ME & BACKGROUND
+                <h2 class="font-headline-lg-mobile md:font-headline-lg text-[26px] sm:text-headline-lg-mobile md:text-headline-lg text-primary flex items-center gap-2">
+                    <span class="text-primary-fixed-dim md:mt-0 -mt-10">&gt;</span> ABOUT_ME & BACKGROUND
                 </h2>
             </header>
 
@@ -688,10 +609,10 @@
                             <span class="material-symbols-outlined text-[20px]">badge</span> PROFILE_SUMMARY
                         </div>
                         
-                        <p class="font-body-lg text-body-md sm:text-body-lg text-on-surface leading-relaxed mb-4">
+                        <p class="font-body-lg text-sm sm:text-body-lg text-on-surface leading-relaxed mb-4">
                             I am a <strong class="text-primary-fixed">Full-Stack Developer</strong> with real industry experience building scalable web applications, backend microservices, and cloud-integrated solutions—currently completing my BEng (Hons) in Software Engineering at the University of Westminster.
                         </p>
-                        <p class="font-body-md text-[14px] sm:text-body-md text-on-surface-variant leading-relaxed mb-6">
+                        <p class="font-body-md text-xs sm:text-body-md text-on-surface-variant leading-relaxed mb-6">
                             With approximately 1 year of hands-on industry experience at Uvexzon and a strong full-stack background, I turn complex business requirements into clean, production-ready applications. I specialize in building reactive user interfaces using TypeScript and React, alongside resilient backend systems powered by Node.js, Express, Spring Boot, and cloud databases.
                         </p>
                     </div>
@@ -855,7 +776,7 @@
 
     </main>
 
-    <footer class="bg-surface-container-lowest w-full py-12 sm:py-section-gap border-t border-white/5 relative z-10">
+    <footer class="bg-surface-container-lowest w-full pt-12 pb-24 sm:py-section-gap border-t border-white/5 relative z-10">
         <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-6 sm:gap-gutter text-center md:text-left">
             <div class="font-headline-lg text-[20px] sm:text-[24px] font-black text-primary-fixed">
                 CHAVISHKA_SILVA
@@ -870,6 +791,83 @@
             </div>
         </div>
     </footer>
+
+    <!-- MOBILE BOTTOM NAVIGATION BAR -->
+    <nav id="mobile-bottom-nav" class="md:hidden fixed bottom-3 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-[360px] bg-[#0c1205]/95 backdrop-blur-xl border border-white/15 rounded-2xl shadow-[0_10px_35px_rgba(0,0,0,0.85)] px-2 py-1 flex items-center justify-around">
+        <a href="#about" data-target="about" class="mobile-nav-item flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl transition-all duration-300 text-on-surface-variant/70">
+            <span class="material-symbols-outlined text-[18px]">person</span>
+            <span class="font-label-mono text-[8.5px] font-medium tracking-tight">Profile</span>
+        </a>
+        <a href="#skills" data-target="skills" class="mobile-nav-item flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl transition-all duration-300 text-on-surface-variant/70">
+            <span class="material-symbols-outlined text-[18px]">code</span>
+            <span class="font-label-mono text-[8.5px] font-medium tracking-tight">Skills</span>
+        </a>
+        <a href="#projects" data-target="projects" class="mobile-nav-item flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl transition-all duration-300 text-on-surface-variant/70">
+            <span class="material-symbols-outlined text-[18px]">terminal</span>
+            <span class="font-label-mono text-[8.5px] font-medium tracking-tight">Projects</span>
+        </a>
+        <a href="#experience" data-target="experience" class="mobile-nav-item flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl transition-all duration-300 text-on-surface-variant/70">
+            <span class="material-symbols-outlined text-[18px]">reorder</span>
+            <span class="font-label-mono text-[8.5px] font-medium tracking-tight">Log</span>
+        </a>
+    </nav>
+
+    <!-- PROJECT DETAILS MODAL -->
+    <div id="project-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 overflow-y-auto bg-black/80 backdrop-blur-md transition-all duration-300 opacity-0 pointer-events-none">
+        <div id="project-modal-card" class="relative w-full max-w-3xl glass-card bg-[#121414]/95 border border-primary-fixed/40 rounded-xl shadow-[0_0_50px_rgba(177,248,0,0.2)] overflow-hidden transition-all duration-300 transform scale-95 max-h-[90vh] flex flex-col">
+            <!-- Modal Header -->
+            <div class="flex items-center justify-between p-4 sm:p-5 border-b border-white/10 bg-surface-container-highest/60">
+                <div class="flex items-center gap-2 pr-2">
+                    <span class="material-symbols-outlined text-primary-fixed text-[20px]">terminal</span>
+                    <span id="modal-category-badge" class="font-label-mono text-[10px] sm:text-caption text-primary-fixed bg-primary-fixed/10 px-2.5 py-0.5 rounded border border-primary-fixed/30 font-bold uppercase">FEATURED PROJECT</span>
+                </div>
+                <button id="modal-close-btn" aria-label="Close modal" class="w-8 h-8 rounded-full bg-white/5 border border-white/15 flex items-center justify-center text-on-surface hover:text-primary-fixed hover:border-primary-fixed transition-colors">
+                    <span class="material-symbols-outlined text-[18px]">close</span>
+                </button>
+            </div>
+
+            <!-- Modal Scrollable Content -->
+            <div class="p-4 sm:p-6 overflow-y-auto space-y-5 flex-grow">
+                <!-- Modal Image Container -->
+                <div class="relative w-full h-48 sm:h-64 rounded-lg overflow-hidden border border-white/10 bg-surface-container-lowest">
+                    <img id="modal-image" src="" alt="" class="w-full h-full object-cover">
+                    <div class="absolute top-3 left-3 flex gap-2">
+                        <span id="modal-date-badge" class="bg-black/70 border border-white/15 text-primary-fixed px-2.5 py-1 font-label-mono text-[11px] rounded backdrop-blur-sm"></span>
+                    </div>
+                </div>
+
+                <!-- Title & Context -->
+                <div>
+                    <h3 id="modal-title" class="font-headline-lg-mobile text-[20px] sm:text-[24px] text-primary font-bold leading-tight"></h3>
+                    <div id="modal-subtitle" class="font-label-mono text-[12px] sm:text-[13px] text-primary-fixed font-bold mt-1.5 hidden"></div>
+                </div>
+
+                <!-- Description Section -->
+                <div class="space-y-2">
+                    <h4 class="font-label-mono text-[12px] text-primary-fixed flex items-center gap-1.5 font-bold uppercase">
+                        <span class="material-symbols-outlined text-[16px]">description</span> PROJECT_OVERVIEW
+                    </h4>
+                    <p id="modal-description" class="font-body-md text-[13px] sm:text-[14px] text-on-surface-variant leading-relaxed bg-surface-variant/20 p-4 rounded-lg border border-white/5"></p>
+                </div>
+
+                <!-- Technologies Section -->
+                <div class="space-y-2">
+                    <h4 class="font-label-mono text-[12px] text-primary-fixed flex items-center gap-1.5 font-bold uppercase">
+                        <span class="material-symbols-outlined text-[16px]">code</span> TECHNOLOGIES_USED
+                    </h4>
+                    <div id="modal-tech-tags" class="flex flex-wrap gap-2"></div>
+                </div>
+
+                <!-- Relevant Links Section -->
+                <div id="modal-links-container" class="space-y-2 pt-2 border-t border-white/10 hidden">
+                    <h4 class="font-label-mono text-[12px] text-primary-fixed flex items-center gap-1.5 font-bold uppercase">
+                        <span class="material-symbols-outlined text-[16px]">link</span> LIVE_EVIDENCE_&_LINKS
+                    </h4>
+                    <div id="modal-links-buttons" class="flex flex-wrap gap-3 pt-1"></div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <script src="script.js"></script>
 </body>
