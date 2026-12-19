@@ -5,110 +5,32 @@
     <meta content="width=device-width, initial-scale=1.0" name="viewport" />
     <meta name="description" content="Chavishka Silva - Full-Stack Developer | BEng Software Engineering Undergraduate | 1 Year Industry Experience">
     <title>Chavishka Silva | Full-Stack Developer</title>
-    
-    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <meta name="theme-color" content="#121414" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+    <!-- Open Graph / Link Preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Chavishka Silva | Full-Stack Developer" />
+    <meta property="og:description" content="Full-Stack Developer &amp; BEng (Hons) Software Engineering Undergraduate with 1 year of industry experience building scalable web applications, REST APIs, and cloud systems." />
+    <meta property="og:image" content="images/sobaa_cricket_app.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Chavishka Silva | Full-Stack Developer" />
+    <meta name="twitter:description" content="Full-Stack Developer &amp; BEng (Hons) Software Engineering Undergraduate with 1 year of industry experience." />
+    <meta name="twitter:image" content="images/sobaa_cricket_app.png" />
+
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;700;800&family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Sora:wght@400;700;800&display=swap" rel="stylesheet" />
     <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
-    
-    <link rel="stylesheet" href="styles.css">
-    
-    <script id="tailwind-config">
-        tailwind.config = {
-            darkMode: "class",
-            theme: {
-                extend: {
-                    "colors": {
-                        "inverse-primary": "#486800",
-                        "secondary-container": "#474746",
-                        "on-error": "#690005",
-                        "on-tertiary-container": "#656464",
-                        "surface": "#121414",
-                        "inverse-surface": "#e2e2e2",
-                        "surface-container-highest": "#333535",
-                        "surface-bright": "#38393a",
-                        "surface-container-high": "#282a2b",
-                        "error-container": "#93000a",
-                        "on-secondary-fixed-variant": "#474746",
-                        "on-primary-fixed-variant": "#354e00",
-                        "secondary": "#c8c6c5",
-                        "outline-variant": "#424a33",
-                        "secondary-fixed-dim": "#c8c6c5",
-                        "tertiary": "#ffffff",
-                        "tertiary-fixed-dim": "#c9c6c5",
-                        "secondary-fixed": "#e5e2e1",
-                        "primary-fixed-dim": "#9bd900",
-                        "outline": "#8c9479",
-                        "surface-variant": "#333535",
-                        "primary-fixed": "#b1f800",
-                        "background": "#121414",
-                        "primary": "#ffffff",
-                        "on-primary": "#243600",
-                        "on-surface": "#e2e2e2",
-                        "primary-container": "#b1f800",
-                        "on-secondary-fixed": "#1c1b1b",
-                        "on-tertiary-fixed": "#1c1b1b",
-                        "surface-dim": "#121414",
-                        "surface-container-low": "#1a1c1c",
-                        "on-secondary-container": "#b7b5b4",
-                        "on-error-container": "#ffdad6",
-                        "tertiary-container": "#e5e2e1",
-                        "on-surface-variant": "#c2caad",
-                        "on-primary-fixed": "#131f00",
-                        "surface-container": "#1e2020",
-                        "surface-tint": "#9bd900",
-                        "on-primary-container": "#4d6e00",
-                        "surface-container-lowest": "#0c0f0f",
-                        "on-tertiary": "#313030",
-                        "tertiary-fixed": "#e5e2e1",
-                        "inverse-on-surface": "#2f3131",
-                        "error": "#ffb4ab",
-                        "on-background": "#e2e2e2",
-                        "on-secondary": "#313030",
-                        "on-tertiary-fixed-variant": "#474646"
-                    },
-                    "borderRadius": {
-                        "DEFAULT": "0.125rem",
-                        "lg": "0.25rem",
-                        "xl": "0.5rem",
-                        "full": "0.75rem"
-                    },
-                    "spacing": {
-                        "margin-mobile": "20px",
-                        "unit": "8px",
-                        "section-gap": "120px",
-                        "margin-desktop": "64px",
-                        "container-max": "1380px",
-                        "gutter": "24px"
-                    },
-                    "fontFamily": {
-                        "headline-lg": ["Sora"],
-                        "caption": ["JetBrains Mono"],
-                        "body-md": ["JetBrains Mono"],
-                        "headline-lg-mobile": ["Sora"],
-                        "label-mono": ["JetBrains Mono"],
-                        "body-lg": ["JetBrains Mono"],
-                        "headline-xl": ["Sora"]
-                    },
-                    "fontSize": {
-                        "headline-lg": ["40px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
-                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }],
-                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
-                        "label-mono": ["14px", { "lineHeight": "1.0", "fontWeight": "500" }],
-                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
-                        "headline-xl": ["64px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800" }]
-                    },
-                    "boxShadow": {
-                        'neon': '0 0 20px rgba(182,255,0,0.2)',
-                    }
-                }
-            }
-        }
-    </script>
+
+    <link rel="stylesheet" href="assets/styles.css?v=6" />
 </head>
 <body class="bg-background text-on-surface font-body-md antialiased min-h-screen flex flex-col relative overflow-x-hidden max-w-[100vw]">
+    <div id="scroll-sentinel" aria-hidden="true" class="absolute top-0 left-0 h-10 w-px pointer-events-none"></div>
     
     <!-- PRELOADER -->
     <div id="cyber-preloader" class="fixed inset-0 z-[100] bg-[#080c03] flex items-center justify-center transition-opacity duration-700 ease-out select-none">
@@ -150,6 +72,17 @@
             </div>
         </div>
     </div>
+    <script>
+        (function () {
+            try {
+                var reducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+                if (reducedMotion || sessionStorage.getItem('chavishka_preloader_seen') === '1') {
+                    var el = document.getElementById('cyber-preloader');
+                    if (el) el.style.display = 'none';
+                }
+            } catch (e) {}
+        })();
+    </script>
 
     <!-- BACKGROUND EFFECTS -->
     <div class="absolute inset-0 grid-bg pointer-events-none z-0"></div>
@@ -163,24 +96,31 @@
                 <span>CodeVoyagerXX</span>
             </a>
             
-            <div class="hidden md:flex items-center gap-8">
-                <a class="text-primary-fixed border-b-2 border-primary-fixed pb-1 font-label-mono text-label-mono transition-transform scale-95" href="#hero">Home</a>
-                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm" href="#skills">Skills</a>
-                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm" href="#projects">Projects</a>
-                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm" href="#experience">Experience</a>
-                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm" href="#about">About</a>
+            <div id="nav-links" class="hidden md:flex items-center gap-8 relative">
+                <span id="nav-indicator" class="nav-indicator" aria-hidden="true"></span>
+                <a class="text-primary-fixed pb-1 font-label-mono text-label-mono" href="#hero">Home</a>
+                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm pb-1" href="#skills">Skills</a>
+                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm pb-1" href="#projects">Projects</a>
+                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm pb-1" href="#experience">Experience</a>
+                <a class="text-on-surface-variant font-label-mono text-label-mono hover:text-primary-fixed transition-colors duration-300 hover:glow-sm pb-1" href="#about">About</a>
             </div>
 
             <div class="flex items-center gap-2 sm:gap-4">
+                <button type="button" data-open-palette class="palette-trigger" aria-label="Open command palette">
+                    <span class="material-symbols-outlined text-[16px]">search</span>
+                    <span class="hidden md:inline">Search</span>
+                    <kbd class="hidden md:inline palette-kbd" data-shortcut-label>Ctrl K</kbd>
+                </button>
                 <a class="hidden lg:flex items-center gap-2 text-on-surface-variant hover:text-primary-fixed transition-colors font-label-mono text-caption border border-white/10 px-3 py-1.5 rounded" href="https://github.com/CodeVoyagerXX" target="_blank" rel="noopener">
                     <span class="material-symbols-outlined text-[16px]">code</span>
                     GitHub
                 </a>
-                <a class="bg-primary-fixed text-[#080d02] font-bold font-label-mono text-[10px] sm:text-label-mono px-2.5 sm:px-5 py-1 sm:py-2.5 rounded-DEFAULT hover:glow-primary transition-all duration-300 flex items-center gap-1 sm:gap-2 whitespace-nowrap" href="#contact">
+                <a class="bg-primary-fixed text-[#080d02] font-bold font-label-mono text-[10px] sm:text-label-mono px-2.5 sm:px-5 py-1 sm:py-2.5 rounded hover:glow-primary transition-all duration-300 flex items-center gap-1 sm:gap-2 whitespace-nowrap" href="#contact">
                     Let's Talk <span class="material-symbols-outlined text-[14px] sm:text-[18px]">arrow_forward</span>
                 </a>
             </div>
         </div>
+        <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
     </nav>
 
     <main class="flex-grow pt-20 md:mt-4 mt-7 sm:pt-32 pb-section-gap relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop space-y-section-gap">
@@ -190,11 +130,6 @@
             <div class="flex flex-col lg:flex-row items-center justify-between gap-gutter lg:gap-16 w-full">
                 
                 <div class="w-full lg:w-1/2 flex flex-col items-start gap-5 sm:gap-6" data-aos="fade-right">
-                    <!-- STATUS BADGE -->
-                    <div class="w-full border border-primary-fixed/40 bg-primary-fixed/10 p-3 rounded font-label-mono text-[11px] sm:text-[13px] text-primary-fixed flex items-center gap-2">
-                        <span class="w-2 h-2 rounded-full bg-primary-fixed animate-ping flex-shrink-0"></span>
-                        <span class="leading-tight font-bold">Available for Full-Stack Roles & Technical Projects</span>
-                    </div>
                     
                     <div class="space-y-4 w-full">
                         <h1 class="font-headline-lg-mobile text-[26px] sm:text-headline-lg-mobile md:font-headline-xl md:text-headline-xl text-on-surface max-w-2xl break-words leading-tight">
@@ -234,7 +169,7 @@
                             <div class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">Industry Experience</div>
                         </div>
                         <div>
-                            <div class="font-headline-lg-mobile text-[20px] sm:text-headline-lg-mobile text-on-surface font-bold">15+</div>
+                            <div class="font-headline-lg-mobile text-[20px] sm:text-headline-lg-mobile text-on-surface font-bold" data-count="15" data-suffix="+">15+</div>
                             <div class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">Production Projects</div>
                         </div>
                         <div>
@@ -247,7 +182,7 @@
                 <div class="w-full lg:w-1/2 relative mt-12 lg:mt-0" data-aos="fade-left" data-aos-delay="200">
                     <div class="absolute -top-3 -right-3 sm:-top-4 sm:-right-4 w-24 h-24 sm:w-32 sm:h-32 border-t-2 border-r-2 border-primary-fixed/20 z-0"></div>
                     <div class="absolute -bottom-3 -left-3 sm:-bottom-4 sm:-left-4 w-24 h-24 sm:w-32 sm:h-32 border-b-2 border-l-2 border-primary-fixed/20 z-0"></div>
-                    
+
                     <div class="glass-panel rounded-xl overflow-hidden relative z-10 shadow-2xl w-full">
                         <div class="flex items-center px-3.5 py-2.5 sm:px-4 sm:py-3 border-b border-white/10 bg-surface-container-highest/50">
                             <div class="flex gap-1.5 flex-shrink-0">
@@ -290,7 +225,7 @@
 
         <!-- FULL-WIDTH SCREEN ANIMATION MARQUEE BAR -->
         <div class="relative left-1/2 right-1/2 -ml-[50vw] -mr-[50vw] w-[100vw] max-w-[100vw] -mt-12 sm:-mt-20 border-y border-primary-fixed/20 py-4 bg-primary-fixed/5 backdrop-blur-sm overflow-hidden select-none z-10">
-            <div class="flex whitespace-nowrap animate-[marquee_25s_linear_infinite] font-label-mono text-[14px] sm:text-body-md text-primary-fixed items-center gap-8">
+            <div class="marquee-track flex whitespace-nowrap animate-[marquee_25s_linear_infinite] font-label-mono text-[14px] sm:text-body-md text-primary-fixed items-center gap-8">
                 <span class="inline-flex items-center gap-2"><span class="material-symbols-outlined text-[20px]">badge</span> 1 YEAR INDUSTRY EXPERIENCE</span>
                 <span class="text-primary-fixed/30">•</span>
                 <span class="inline-flex items-center gap-2"><span class="material-symbols-outlined text-[20px]">dns</span> BACKEND MICROSERVICES & REST APIs</span>
@@ -323,7 +258,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-gutter">
                 <div class="glass-card p-5 sm:p-unit md:p-[32px] neon-glow transition-all duration-300 rounded group relative overflow-hidden" data-aos="fade-up" data-aos-delay="100">
                     <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <span class="material-symbols-outlined" style="font-size: 48px; sm:font-size: 64px;">code</span>
+                        <span class="material-symbols-outlined text-[48px] sm:text-[64px]">code</span>
                     </div>
                     <div class="font-label-mono text-[12px] sm:text-label-mono text-primary-fixed-dim mb-4 flex items-center gap-2">
                         <span class="material-symbols-outlined text-[16px] sm:text-[18px]">terminal</span> MODULE_01 // LANGUAGES
@@ -373,7 +308,7 @@
 
                 <div class="glass-card p-5 sm:p-unit md:p-[32px] neon-glow transition-all duration-300 rounded group relative overflow-hidden" data-aos="fade-up" data-aos-delay="200">
                     <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <span class="material-symbols-outlined" style="font-size: 48px; sm:font-size: 64px;">web</span>
+                        <span class="material-symbols-outlined text-[48px] sm:text-[64px]">web</span>
                     </div>
                     <div class="font-label-mono text-[12px] sm:text-label-mono text-primary-fixed-dim mb-4 flex items-center gap-2">
                         <span class="material-symbols-outlined text-[16px] sm:text-[18px]">layers</span> MODULE_02 // FRAMEWORKS_&_WEB
@@ -394,7 +329,7 @@
 
                 <div class="glass-card p-5 sm:p-unit md:p-[32px] neon-glow transition-all duration-300 rounded group relative overflow-hidden" data-aos="fade-up" data-aos-delay="300">
                     <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <span class="material-symbols-outlined" style="font-size: 48px; sm:font-size: 64px;">cloud</span>
+                        <span class="material-symbols-outlined text-[48px] sm:text-[64px]">cloud</span>
                     </div>
                     <div class="font-label-mono text-[12px] sm:text-label-mono text-primary-fixed-dim mb-4 flex items-center gap-2">
                         <span class="material-symbols-outlined text-[16px] sm:text-[18px]">dns</span> MODULE_03 // DATABASES_&_CLOUD
@@ -417,7 +352,7 @@
 
                 <div class="glass-card p-5 sm:p-unit md:p-[32px] neon-glow transition-all duration-300 rounded group relative overflow-hidden" data-aos="fade-up" data-aos-delay="400">
                     <div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                        <span class="material-symbols-outlined" style="font-size: 48px; sm:font-size: 64px;">build</span>
+                        <span class="material-symbols-outlined text-[48px] sm:text-[64px]">build</span>
                     </div>
                     <div class="font-label-mono text-[12px] sm:text-label-mono text-primary-fixed-dim mb-4 flex items-center gap-2">
                         <span class="material-symbols-outlined text-[16px] sm:text-[18px]">construction</span> MODULE_04 // TOOLS_&_DEV_ENV
@@ -460,6 +395,9 @@
                 </div>
             </header>
 
+            <div id="project-filters" class="project-filters" role="toolbar" aria-label="Filter projects by type"></div>
+            <p id="project-filter-empty" class="font-label-mono text-[12px] text-outline mb-8" hidden>&gt; No featured projects match this filter.</p>
+
             <div class="relative mb-14 sm:mb-24">
                 <div id="featured-projects-grid" class="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 overflow-x-auto sm:overflow-visible snap-x snap-mandatory scrollbar-none py-1 -mx-4 px-4 sm:mx-0 sm:px-0"></div>
                 <!-- Mobile Carousel Pagination Dots -->
@@ -474,7 +412,7 @@
                         <span class="font-label-mono text-[11px] text-primary-fixed font-bold">// INDUSTRY_EXPERIENCE</span>
                     </div>
                     <h2 class="font-headline-lg-mobile text-[24px] sm:text-[28px] md:text-headline-lg text-primary uppercase tracking-tight whitespace-nowrap">
-                        &gt; INTERNSHIP_PROJECTS<span class="text-primary-fixed animate-pulse">_</span>
+                        &gt; INDUSTRY_PROJECTS<span class="text-primary-fixed animate-pulse">_</span>
                     </h2>
                 </div>
                 <div class="font-caption text-[12px] sm:text-caption text-on-surface-variant max-w-md text-left md:text-right">
@@ -486,6 +424,21 @@
                 <div id="internship-projects-grid" class="flex sm:grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6 lg:gap-8 overflow-x-auto sm:overflow-visible snap-x snap-mandatory scrollbar-none py-1 -mx-4 px-4 sm:mx-0 sm:px-0"></div>
                 <!-- Mobile Carousel Pagination Dots -->
                 <div id="internship-carousel-dots" class="sm:hidden flex justify-center items-center gap-2 mt-4"></div>
+                <p id="internship-filter-empty" class="font-label-mono text-[12px] text-outline" hidden>&gt; No industry projects match this filter.</p>
+            </div>
+
+            <!-- LIVE GITHUB ACTIVITY -->
+            <div id="github-widget" class="mt-14 sm:mt-24" data-aos="fade-up">
+                <header class="mb-6 sm:mb-8 flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-white/10 pb-5">
+                    <div>
+                        <span class="font-label-mono text-[12px] text-surface-tint mb-2 block opacity-80">// LIVE_FROM_API.GITHUB.COM</span>
+                        <h2 class="font-headline-lg-mobile text-[24px] sm:text-[28px] md:text-headline-lg text-primary uppercase tracking-tight">&gt; GITHUB_ACTIVITY<span class="text-primary-fixed animate-pulse">_</span></h2>
+                    </div>
+                    <a href="https://github.com/CodeVoyagerXX" target="_blank" rel="noopener" class="font-label-mono text-[12px] text-primary-fixed hover:underline flex items-center gap-1">@CodeVoyagerXX <span class="material-symbols-outlined text-[14px]">open_in_new</span></a>
+                </header>
+                <div id="gh-stats" class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-5"></div>
+                <div id="gh-langs"></div>
+                <div id="gh-error"></div>
             </div>
         </section>
 
@@ -501,8 +454,13 @@
                 </p>
             </header>
 
-            <div class="space-y-8">
+            <div id="exp-timeline" class="timeline">
+                <div class="timeline-rail" aria-hidden="true"><div class="timeline-rail-fill"></div></div>
+
                 <!-- FEATURED INDUSTRY EXPERIENCE: UVEXZON -->
+                <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <span class="timeline-stamp">JUL 2025</span>
                 <div class="glass-card rounded-xl p-5 sm:p-7 md:p-8 border border-primary-fixed/40 relative overflow-hidden shadow-[0_0_30px_rgba(182,255,0,0.1)]" data-aos="fade-up" data-aos-delay="100">
                     <div class="scan-line"></div>
                     
@@ -521,7 +479,7 @@
                             </div>
                         </div>
                         <div class="lg:text-right flex flex-col justify-center">
-                            <div class="font-label-mono text-[12px] sm:text-body-md text-primary-fixed font-bold">July 2025 – Present</div>
+                            <div class="font-label-mono text-[12px] sm:text-body-md text-primary-fixed font-bold">July 2025 – July 2026</div>
                             <div class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant">Full-Time Internship (1 Year)</div>
                         </div>
                     </div>
@@ -562,7 +520,12 @@
                     </div>
                 </div>
 
+                </div>
+
                 <!-- FREELANCE & CLIENT SOLUTIONS -->
+                <div class="timeline-item">
+                <span class="timeline-node" aria-hidden="true"></span>
+                <span class="timeline-stamp">2024</span>
                 <div class="glass-card rounded-xl p-6 sm:p-8 border border-white/10 hover:border-white/20 transition-all" data-aos="fade-up" data-aos-delay="200">
                     <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 border-b border-white/10 pb-4 mb-4">
                         <div>
@@ -589,6 +552,7 @@
                         <span class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant bg-surface-variant/50 px-2.5 py-1 rounded border border-outline-variant/30">WordPress Architecture</span>
                         <span class="font-label-mono text-[10px] sm:text-caption text-on-surface-variant bg-surface-variant/50 px-2.5 py-1 rounded border border-outline-variant/30">Database Optimization</span>
                     </div>
+                </div>
                 </div>
             </div>
         </section>
@@ -669,6 +633,42 @@
             </div>
         </section>
 
+        <!-- INTERACTIVE TERMINAL + 3D CORE -->
+        <section id="playground" class="playground" data-aos="fade-up">
+            <div class="mb-5 sm:mb-6">
+                <span class="font-label-mono text-[11px] sm:text-caption text-primary-fixed mb-2 block">// INTERACTIVE_SHELL</span>
+                <h2 class="font-headline-lg-mobile text-[22px] sm:text-[28px] text-on-surface">Explore by command line.</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 items-stretch">
+                <div class="glass-panel rounded-xl overflow-hidden relative shadow-2xl w-full flex flex-col term-window">
+                    <div class="flex items-center px-3.5 py-2.5 sm:px-4 sm:py-3 border-b border-white/10 bg-surface-container-highest/50">
+                        <div class="flex gap-1.5 flex-shrink-0">
+                            <div class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-error/50"></div>
+                            <div class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-secondary/50"></div>
+                            <div class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-primary-fixed/50"></div>
+                        </div>
+                        <div class="mx-auto font-label-mono text-[10px] sm:text-caption text-on-surface-variant flex items-center gap-1.5 truncate px-2">
+                            <span class="material-symbols-outlined text-[13px] sm:text-[14px] flex-shrink-0">terminal</span>
+                            <span class="truncate">chavishka@dev: ~ (interactive)</span>
+                        </div>
+                    </div>
+                    <div id="term-shell" class="term-shell flex-1 flex flex-col">
+                        <div id="term-output" class="term-output" aria-live="polite"></div>
+                        <form id="term-form" class="term-line" autocomplete="off">
+                            <label for="term-input" class="term-prompt">chavishka@dev:~$</label>
+                            <input id="term-input" class="term-input" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" placeholder="type 'help' and press Enter" aria-label="Terminal command">
+                        </form>
+                    </div>
+                </div>
+
+                <!-- 3D SYSTEM CORE (rendered by assets/core3d.js) -->
+                <div id="hero-core" class="hero-core relative w-full h-64 sm:h-72 md:h-auto md:min-h-[340px] rounded-xl border border-white/10" aria-hidden="true">
+                    <span class="hero-core-label top-3 left-3">// SYSTEM_CORE.render()</span>
+                    <span class="hero-core-label top-3 right-3">DRAG_TO_ROTATE</span>
+                </div>
+            </div>
+        </section>
+
         <!-- CONTACT SECTION -->
         <section id="contact" data-aos="fade-up">
             <div class="glass-card rounded-xl p-5 sm:p-7 md:p-8 relative overflow-hidden border border-primary-fixed/30 shadow-[0_0_30px_rgba(182,255,0,0.1)]">
@@ -685,7 +685,8 @@
                     <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
                         <!-- CONTACT FORM -->
                         <div class="lg:col-span-7 bg-surface-variant/20 p-4 sm:p-6 rounded-xl border border-white/10">
-                            <form id="contact-form" class="space-y-4">
+                            <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ID" method="POST" class="space-y-4">
+                                <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true" />
                                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                     <div>
                                         <label for="contact-name" class="block font-label-mono text-[11px] text-outline mb-1">YOUR NAME *</label>
@@ -728,7 +729,11 @@
                         <!-- QUICK INFO SIDEBAR -->
                         <div class="lg:col-span-5 flex flex-col justify-between space-y-4">
                             <div class="space-y-3">
-                                <a href="mailto:schavishka979@gmail.com" class="p-3.5 bg-surface-variant/30 rounded-xl border border-white/10 hover:border-primary-fixed transition-all block group">
+                                <div class="relative">
+                                <button type="button" data-copy="schavishka979@gmail.com" data-copy-message="Email copied" class="copy-chip" aria-label="Copy email address">
+                                    <span class="material-symbols-outlined text-[15px]">content_copy</span> Copy
+                                </button>
+                                <a href="mailto:schavishka979@gmail.com" class="p-3.5 pr-20 bg-surface-variant/30 rounded-xl border border-white/10 hover:border-primary-fixed transition-all block group">
                                     <div class="flex items-center gap-2 mb-0.5">
                                         <span class="material-symbols-outlined text-primary-fixed text-[18px]">mail</span>
                                         <span class="font-label-mono text-[11px] text-outline">DIRECT EMAIL</span>
@@ -737,6 +742,7 @@
                                         schavishka979@gmail.com
                                     </div>
                                 </a>
+                                </div>
 
                                 <div class="p-3.5 bg-surface-variant/30 rounded-xl border border-white/10">
                                     <div class="flex items-center gap-2 mb-0.5">
@@ -810,25 +816,34 @@
             <span class="material-symbols-outlined text-[18px]">reorder</span>
             <span class="font-label-mono text-[8.5px] font-medium tracking-tight">Log</span>
         </a>
+        <button type="button" data-open-palette class="mobile-nav-item flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl transition-all duration-300 text-on-surface-variant/70" aria-label="Open command palette">
+            <span class="material-symbols-outlined text-[18px]">search</span>
+            <span class="font-label-mono text-[8.5px] font-medium tracking-tight">Search</span>
+        </button>
     </nav>
 
-    <!-- PROJECT DETAILS MODAL -->
-    <div id="project-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 overflow-y-auto bg-black/80 backdrop-blur-md transition-all duration-300 opacity-0 pointer-events-none">
-        <div id="project-modal-card" class="relative w-full max-w-3xl glass-card bg-[#121414]/95 border border-primary-fixed/40 rounded-xl shadow-[0_0_50px_rgba(177,248,0,0.2)] overflow-hidden transition-all duration-300 transform scale-95 max-h-[90vh] flex flex-col">
+    <!-- PROJECT CASE-STUDY MODAL (native <dialog>) -->
+    <dialog id="project-modal" class="project-dialog" aria-labelledby="modal-title">
+        <div id="project-modal-card" class="relative w-full glass-card bg-[#121414]/95 border border-primary-fixed/40 rounded-xl shadow-[0_0_50px_rgba(177,248,0,0.2)] overflow-hidden max-h-[90vh] flex flex-col">
             <!-- Modal Header -->
-            <div class="flex items-center justify-between p-4 sm:p-5 border-b border-white/10 bg-surface-container-highest/60">
-                <div class="flex items-center gap-2 pr-2">
+            <div class="flex items-center justify-between gap-2 p-4 sm:p-5 border-b border-white/10 bg-surface-container-highest/60">
+                <div class="flex items-center gap-2 min-w-0">
                     <span class="material-symbols-outlined text-primary-fixed text-[20px]">terminal</span>
-                    <span id="modal-category-badge" class="font-label-mono text-[10px] sm:text-caption text-primary-fixed bg-primary-fixed/10 px-2.5 py-0.5 rounded border border-primary-fixed/30 font-bold uppercase">FEATURED PROJECT</span>
+                    <span id="modal-category-badge" class="font-label-mono text-[10px] sm:text-caption text-primary-fixed bg-primary-fixed/10 px-2.5 py-0.5 rounded border border-primary-fixed/30 font-bold uppercase truncate">FEATURED PROJECT</span>
+                    <span id="modal-counter" class="hidden sm:inline font-label-mono text-[11px] text-outline"></span>
                 </div>
-                <button id="modal-close-btn" aria-label="Close modal" class="w-8 h-8 rounded-full bg-white/5 border border-white/15 flex items-center justify-center text-on-surface hover:text-primary-fixed hover:border-primary-fixed transition-colors">
-                    <span class="material-symbols-outlined text-[18px]">close</span>
-                </button>
+                <div class="flex items-center gap-2 flex-shrink-0">
+                    <button type="button" id="modal-copy-link" aria-label="Copy link to this project" title="Copy link" class="w-8 h-8 rounded-full bg-white/5 border border-white/15 flex items-center justify-center text-on-surface hover:text-primary-fixed hover:border-primary-fixed transition-colors">
+                        <span class="material-symbols-outlined text-[17px]">link</span>
+                    </button>
+                    <button type="button" id="modal-close-btn" aria-label="Close modal" class="w-8 h-8 rounded-full bg-white/5 border border-white/15 flex items-center justify-center text-on-surface hover:text-primary-fixed hover:border-primary-fixed transition-colors">
+                        <span class="material-symbols-outlined text-[18px]">close</span>
+                    </button>
+                </div>
             </div>
 
             <!-- Modal Scrollable Content -->
-            <div class="p-4 sm:p-6 overflow-y-auto space-y-5 flex-grow">
-                <!-- Modal Image Container -->
+            <div id="modal-scroll" class="p-4 sm:p-6 overflow-y-auto space-y-6 flex-grow">
                 <div class="relative w-full h-48 sm:h-64 rounded-lg overflow-hidden border border-white/10 bg-surface-container-lowest">
                     <img id="modal-image" src="" alt="" class="w-full h-full object-cover">
                     <div class="absolute top-3 left-3 flex gap-2">
@@ -836,39 +851,74 @@
                     </div>
                 </div>
 
-                <!-- Title & Context -->
                 <div>
                     <h3 id="modal-title" class="font-headline-lg-mobile text-[20px] sm:text-[24px] text-primary font-bold leading-tight"></h3>
                     <div id="modal-subtitle" class="font-label-mono text-[12px] sm:text-[13px] text-primary-fixed font-bold mt-1.5 hidden"></div>
+                    <p id="modal-description" class="font-body-md text-[13px] sm:text-[14px] text-on-surface-variant leading-relaxed mt-3"></p>
                 </div>
 
-                <!-- Description Section -->
-                <div class="space-y-2">
-                    <h4 class="font-label-mono text-[12px] text-primary-fixed flex items-center gap-1.5 font-bold uppercase">
-                        <span class="material-symbols-outlined text-[16px]">description</span> PROJECT_OVERVIEW
-                    </h4>
-                    <p id="modal-description" class="font-body-md text-[13px] sm:text-[14px] text-on-surface-variant leading-relaxed bg-surface-variant/20 p-4 rounded-lg border border-white/5"></p>
+                <!-- Case study -->
+                <div id="modal-case" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                    <div id="modal-challenge-box" class="case-box">
+                        <h4 class="case-heading"><span class="material-symbols-outlined text-[16px]">report</span> THE_CHALLENGE</h4>
+                        <p id="modal-challenge" class="case-text"></p>
+                    </div>
+                    <div id="modal-outcome-box" class="case-box case-box--accent">
+                        <h4 class="case-heading"><span class="material-symbols-outlined text-[16px]">rocket_launch</span> THE_OUTCOME</h4>
+                        <p id="modal-outcome" class="case-text"></p>
+                    </div>
+                    <div id="modal-approach-box" class="case-box md:col-span-2">
+                        <h4 class="case-heading"><span class="material-symbols-outlined text-[16px]">construction</span> WHAT_I_BUILT</h4>
+                        <ol id="modal-approach" class="case-steps"></ol>
+                    </div>
                 </div>
 
-                <!-- Technologies Section -->
                 <div class="space-y-2">
-                    <h4 class="font-label-mono text-[12px] text-primary-fixed flex items-center gap-1.5 font-bold uppercase">
-                        <span class="material-symbols-outlined text-[16px]">code</span> TECHNOLOGIES_USED
-                    </h4>
+                    <h4 class="case-heading"><span class="material-symbols-outlined text-[16px]">code</span> TECHNOLOGIES_USED</h4>
                     <div id="modal-tech-tags" class="flex flex-wrap gap-2"></div>
                 </div>
 
-                <!-- Relevant Links Section -->
                 <div id="modal-links-container" class="space-y-2 pt-2 border-t border-white/10 hidden">
-                    <h4 class="font-label-mono text-[12px] text-primary-fixed flex items-center gap-1.5 font-bold uppercase">
-                        <span class="material-symbols-outlined text-[16px]">link</span> LIVE_EVIDENCE_&_LINKS
-                    </h4>
+                    <h4 class="case-heading"><span class="material-symbols-outlined text-[16px]">link</span> LIVE_EVIDENCE_&_LINKS</h4>
                     <div id="modal-links-buttons" class="flex flex-wrap gap-3 pt-1"></div>
                 </div>
             </div>
-        </div>
-    </div>
 
-    <script src="script.js"></script>
+            <!-- Prev / next -->
+            <div class="grid grid-cols-2 border-t border-white/10 bg-surface-container-highest/40">
+                <button type="button" id="modal-prev" class="modal-nav-btn text-left border-r border-white/10">
+                    <span class="modal-nav-label"><span class="material-symbols-outlined text-[14px]">arrow_back</span> PREV</span>
+                    <span id="modal-prev-title" class="modal-nav-title"></span>
+                </button>
+                <button type="button" id="modal-next" class="modal-nav-btn text-right items-end">
+                    <span class="modal-nav-label">NEXT <span class="material-symbols-outlined text-[14px]">arrow_forward</span></span>
+                    <span id="modal-next-title" class="modal-nav-title"></span>
+                </button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- COMMAND PALETTE (Ctrl/⌘ + K) -->
+    <dialog id="cmdk" class="cmdk" aria-label="Command palette">
+        <div class="cmdk-panel">
+            <div class="cmdk-search">
+                <span class="material-symbols-outlined text-primary-fixed text-[20px]">terminal</span>
+                <input id="cmdk-input" type="text" role="combobox" aria-expanded="true" aria-controls="cmdk-list" aria-autocomplete="list" autocomplete="off" spellcheck="false" placeholder="Search sections, projects, actions…">
+                <kbd class="palette-kbd">Esc</kbd>
+            </div>
+            <ul id="cmdk-list" class="cmdk-list" role="listbox"></ul>
+            <div class="cmdk-footer">
+                <span><kbd class="palette-kbd">↑</kbd><kbd class="palette-kbd">↓</kbd> navigate</span>
+                <span><kbd class="palette-kbd">↵</kbd> select</span>
+                <span class="hidden sm:inline">try: <em>sobaa</em>, <em>cv</em>, <em>backend</em></span>
+            </div>
+        </div>
+    </dialog>
+
+    <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+    <script src="script.js?v=5"></script>
+    <script src="features.js?v=5"></script>
+    <script type="module" src="assets/core3d.js?v=6"></script>
 </body>
 </html>
